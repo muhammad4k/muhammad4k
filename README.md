@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hey, I'm Muhammad Khalid 👋
 
-<!--
-**muhammad4k/muhammad4k** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MSc Artificial Intelligence — University of Surrey (2026)  
+💼 Ex ML Developer @ DreamAI | Ex Intern @ Huawei  
+📍 Nottingham, UK · Open to AI & ML roles in the UK  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 What I work with
+
+**ML & AI:** Python · PyTorch · TensorFlow · Computer Vision · Model Deployment  
+**Dev:** Kotlin · Angular · Firebase · JavaScript · SQL  
+**Tools:** Git · Google Cloud · Figma  
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech |
+|---------|-------------|------|
+| 🪵 Wooden Carvings Recognition | ML model to identify cultural artifacts from images | Python · CV · Deep Learning |
+| 👗 ARFIT | AR app for virtual clothing try-on & body measurement | Kotlin · Firebase · CLO 3D |
+
+---
+
+## 📫 Let's connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin)](https://linkedin.com/in/muhammadkhalidcr)
+[![Email](https://img.shields.io/badge/Email-red?style=flat&logo=gmail)](mailto:muhammad4official2025@gmail.com)
